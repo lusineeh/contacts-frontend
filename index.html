@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Contacts App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <h1>Contacts App</h1>
+
+  <section>
+    <h2>Register</h2>
+    <input id="reg-username" placeholder="Username" />
+    <input id="reg-password" type="password" placeholder="Password" />
+    <button onclick="register()">Register</button>
+  </section>
+
+  <section>
+    <h2>Login</h2>
+    <input id="login-username" placeholder="Username" />
+    <input id="login-password" type="password" placeholder="Password" />
+    <button onclick="login()">Login</button>
+  </section>
+
+  <section>
+    <h2>Create Contact</h2>
+    <input id="name" placeholder="Name" />
+    <input id="email" placeholder="Email" />
+    <input id="phone" placeholder="Phone" />
+    <button onclick="createContact()">Create</button>
+  </section>
+
+  <section>
+    <h2>Contacts</h2>
+    <ul id="contacts"></ul>
+    <button onclick="loadContacts()">Refresh</button>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
